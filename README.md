@@ -17,9 +17,7 @@
 - 🎓 Pursuing **B.Tech in Artificial Intelligence & Data Science**
 - 💻 Passionate about **AI, Machine Learning & Open Source**
 - 🧩 Solved **300+ LeetCode Problems**
-- 🚀 Interested in **LLMs, AI Agents & Full Stack AI Apps**
-- 🌱 Currently learning **Deep Learning & System Design**
-
+- 🚀 Interested in **LLMs, AI Agents
 ---
 
 ## 🛠️ Tech Stack & Tools
