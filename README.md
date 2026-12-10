@@ -1,105 +1,24 @@
-# Hi there 👋
+# 👋 Hi there, I'm Karunya
 
-<h1 align="center">👋 Hi, I'm Karunya</h1>
+\<h1 align="center">👋 Hi, I'm Karunya\</h1>
 
-<h3 align="center">
-🚀 AI & Data Science Student | Machine Learning | Deep Learning | Data Analytics | Open Source
-</h3>
+\<h3 align="center"> ⚙️ Systems Enthusiast | Backend Engineering Learner | Problem Solver \</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Machine+Learning+Enthusiast;LeetCode+Problem+Solver;Open+Source+Contributor;Future+AI+Engineer" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Passionate+About+Backend+Systems;Exploring+System+Design;Learning+Distributed+Systems;Understanding+How+Things+Work+Under+the+Hood;Data+Structures+%26+Algorithms](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&color=00F7FF\&center=true\&vCenter=true\&width=700\&lines=Passionate+About+Backend+Systems;Exploring+System+Design;Learning+Distributed+Systems;Understanding+How+Things+Work+Under+the+Hood;Data+Structures+%26+Algorithms)" /> \</p>
 
 ---
 
 ## 🧠 About Me
 
-- 🎓 Pursuing **B.Tech in Artificial Intelligence & Data Science**
-- 💻 Passionate about **AI, Machine Learning & Open Source**
-- 🧩 Solved **300+ LeetCode Problems**
-- 🚀 Interested in **LLMs, AI Agents
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+- ⚙️ Passionate about **Backend Engineering and Systems**
+- 📚 Currently learning **Backend Development and System Design**
+- 🌐 Interested in **Distributed Systems, Networking, Databases, and Scalability**
+- 🧩 Practicing **Data Structures & Algorithms** on LeetCode
+- 🔍 Curious about how software systems work under the hood.
 
 ---
 
-### 🧰 Tools & Platforms
+\<p align="center">
+&#x20; ⚙️ \<i>"Understand the system. Engineer the solution. Build for scale."\</i>
+\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</p>
-
----
-
-## 🏆 LeetCode Stats
-
-<p align="center">
-  <a href="https://leetcode.com/u/FreeeStyle/">
-    <img src="https://leetcard.jacoblin.cool/FreeeStyle?theme=dark&font=Karma&ext=contest"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karunya-lol&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karunya-lol&layout=compact&theme=tokyonight)
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=karunya-lol&theme=tokyonight)
-
-## 🏆 LeetCode Stats
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/FreeeStyle?theme=dark&font=Karma)
-
----
-
-## 🌐 Connect With Me
-
-<p>
-  <a href="https://leetcode.com/u/FreeeStyle/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-  </a>
-
-  <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-🔥 <i>"Dream in code, think in data, and build with AI."</i>
-</p>
